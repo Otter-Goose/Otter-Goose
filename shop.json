@@ -3,10 +3,89 @@
   "email": "goose_co26@yahoo.com",
   "shipping": 2,
   "freeShippingOver": 0,
-  "shipToCountries": ["GB"],
+  "shipToCountries": [
+    "GB"
+  ],
   "products": [
-    { "id": "slip-lead", "name": "Slip Lead", "tag": "Dog lead", "price": 15,
-      "description": "110 cm long, thin and lightweight, and small enough to fit in a pocket. Strong, non-stretch cord keeps a secure connection between you and your dog. A metal ring lets the slip loosen easily to help prevent choking, and a rope stopper lets you set the size of the loop.",
-      "image": "" }
+    {
+      "id": "sprint-orange",
+      "name": "Classic Slip Lead Sprint Line – Orange",
+      "tag": "Sprint Line",
+      "price": 15,
+      "description": "A light, pocket-sized slip lead for everyday walks and working days. The 5 mm non-stretch cord gives a clear, direct connection between you and your dog, and the bright colours are easy to spot in the field or the bottom of a bag. A metal eye lets the slip release the moment you ease off, and the rope stopper lets you set the loop to fit. Handmade, roughly 110–130 cm long.",
+      "image": ""
+    },
+    {
+      "id": "sprint-red",
+      "name": "Classic Slip Lead Sprint Line – Red",
+      "tag": "Sprint Line",
+      "price": 15,
+      "description": "A light, pocket-sized slip lead for everyday walks and working days. The 5 mm non-stretch cord gives a clear, direct connection between you and your dog, and the bright colours are easy to spot in the field or the bottom of a bag. A metal eye lets the slip release the moment you ease off, and the rope stopper lets you set the loop to fit. Handmade, roughly 110–130 cm long.",
+      "image": ""
+    },
+    {
+      "id": "sprint-pink",
+      "name": "Classic Slip Lead Sprint Line – Pink",
+      "tag": "Sprint Line",
+      "price": 15,
+      "description": "A light, pocket-sized slip lead for everyday walks and working days. The 5 mm non-stretch cord gives a clear, direct connection between you and your dog, and the bright colours are easy to spot in the field or the bottom of a bag. A metal eye lets the slip release the moment you ease off, and the rope stopper lets you set the loop to fit. Handmade, roughly 110–130 cm long.",
+      "image": ""
+    },
+    {
+      "id": "slip6-navy",
+      "name": "Slip Lead (6 mm) – Navy",
+      "tag": "Slip Lead",
+      "price": 15,
+      "description": "A handmade slip lead in a thicker 6 mm cord that sits comfortably in the hand. Non-stretch, so every signal reaches your dog clearly, with a metal eye for a smooth release and a rope stopper to set the loop. Light enough to roll up into a pocket. Roughly 110–130 cm long.",
+      "image": ""
+    },
+    {
+      "id": "slip6-red",
+      "name": "Slip Lead (6 mm) – Red",
+      "tag": "Slip Lead",
+      "price": 15,
+      "description": "A handmade slip lead in a thicker 6 mm cord that sits comfortably in the hand. Non-stretch, so every signal reaches your dog clearly, with a metal eye for a smooth release and a rope stopper to set the loop. Light enough to roll up into a pocket. Roughly 110–130 cm long.",
+      "image": ""
+    },
+    {
+      "id": "twin-orange",
+      "name": "Twin Slip Lead Sprint Line – Orange",
+      "tag": "Twin lead",
+      "price": 20,
+      "description": "Walk two dogs with one lead. Two slip loops on a light 5 mm non-stretch cord keep both dogs close and under control, leaving you a hand free. Each loop has its own metal eye and stopper, so you can set each one to fit. Bright colours, pocket-sized and handmade, roughly 115–140 cm long.",
+      "image": ""
+    },
+    {
+      "id": "twin-red",
+      "name": "Twin Slip Lead Sprint Line – Red",
+      "tag": "Twin lead",
+      "price": 20,
+      "description": "Walk two dogs with one lead. Two slip loops on a light 5 mm non-stretch cord keep both dogs close and under control, leaving you a hand free. Each loop has its own metal eye and stopper, so you can set each one to fit. Bright colours, pocket-sized and handmade, roughly 115–140 cm long.",
+      "image": ""
+    },
+    {
+      "id": "twin-pink",
+      "name": "Twin Slip Lead Sprint Line – Pink",
+      "tag": "Twin lead",
+      "price": 20,
+      "description": "Walk two dogs with one lead. Two slip loops on a light 5 mm non-stretch cord keep both dogs close and under control, leaving you a hand free. Each loop has its own metal eye and stopper, so you can set each one to fit. Bright colours, pocket-sized and handmade, roughly 115–140 cm long.",
+      "image": ""
+    },
+    {
+      "id": "twin6-red",
+      "name": "Twin Slip Lead (6 mm) – Red",
+      "tag": "Twin lead",
+      "price": 20,
+      "description": "Walk two dogs with one lead, in a thicker 6 mm cord that sits comfortably in the hand. Two slip loops on non-stretch cord, each with its own metal eye and stopper for an adjustable fit. Handmade, roughly 115–140 cm long.",
+      "image": ""
+    },
+    {
+      "id": "twin6-navy",
+      "name": "Twin Slip Lead (6 mm) – Navy",
+      "tag": "Twin lead",
+      "price": 20,
+      "description": "Walk two dogs with one lead, in a thicker 6 mm cord that sits comfortably in the hand. Two slip loops on non-stretch cord, each with its own metal eye and stopper for an adjustable fit. Handmade, roughly 115–140 cm long.",
+      "image": ""
+    }
   ]
 }

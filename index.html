@@ -66,6 +66,9 @@ nav a.on{opacity:1;box-shadow:inset 0 -2px 0 #CFA864}
 .hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 .art{aspect-ratio:4/5;max-width:100%;background:var(--green-2);display:grid;place-items:center;overflow:hidden}
 .art img{width:100%;height:100%;object-fit:cover}
+.hero-photo{position:relative}
+.hero-photo img{position:absolute;inset:0;object-position:35% 62%}
+@media (max-width:760px){.hero .art.hero-photo{aspect-ratio:1/1}}
 @media (max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-block:36px 44px}.hero .art{aspect-ratio:4/3}}
 
 .perks{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-block:40px;border-bottom:1px solid var(--line)}
@@ -204,29 +207,29 @@ let SHOP = { currency:"GBP", email:"", shipping:0, freeShippingOver:0, products:
       const f = SHOP.products[0];
       return '<section class="hero"><div class="wrap"><div>'+
         '<div class="eyebrow">Otter &amp; Goose</div><h1>Stay connected on every walk</h1>'+
-        '<p class="lede">A light, strong slip lead that keeps you and your dog in step, and folds away into the smallest pocket when you\'re done.</p>'+
-        '<div class="actions"><a class="btn btn-light" href="#products">Shop the '+esc(f ? f.name : 'range')+'</a></div>'+
-        '</div>'+art(f||{name:''})+'</div></section>'+
+        '<p class="lede">Handmade leads that keep you and your dog in step, and fold away into the smallest pocket when you\'re done.</p>'+
+        '<div class="actions"><a class="btn btn-light" href="#products">Shop the range</a></div>'+
+        '</div>'+art({name:''})+'</div></section>'+
         '<section class="block"><div class="wrap feature">'+
           '<div class="eyebrow">Connection</div>'+
           '<div><h2>A steady line between you and your dog</h2>'+
-          '<p>The cord is strong and doesn\'t stretch, so every small signal reaches your dog clearly. No slack, no bounce, just a direct connection you can both feel.</p>'+
-          '<p>A metal ring lets the slip loosen the moment the pressure stops, helping to prevent choking. A rope stopper lets you set the loop to the right size for your dog.</p></div>'+
+          '<p>The cord doesn\'t stretch, so every small signal reaches your dog clearly. No slack, no bounce, just a direct connection you can both feel.</p>'+
+          '<p>A metal eye lets the slip loosen the moment the pressure stops, helping to prevent choking. A rope stopper lets you set the loop to the right size for your dog.</p></div>'+
         '</div></section>'+
         '<section class="block band"><div class="wrap feature">'+
           '<div class="eyebrow">Pocket-sized</div>'+
-          '<div><h2>110 cm of lead that fits in your pocket</h2>'+
-          '<p>Thin and lightweight, it rolls up small enough for a jacket or jeans pocket. Keep one on you for every walk, car trip or field, without carrying a bulky lead around.</p></div>'+
+          '<div><h2>A lead that fits in your pocket</h2>'+
+          '<p>Light and handmade, it rolls up small enough for a jacket or jeans pocket. Keep one on you for every walk, car trip or field, without carrying a bulky lead around. Choose 5 mm or 6 mm cord, single or twin, in a range of colours.</p></div>'+
         '</div></section>'+
         '<div class="wrap"><div class="perks">'+
           '<div><strong>Delivery</strong><span>'+(SHOP.freeShippingOver ? 'Free on orders over '+fmt(SHOP.freeShippingOver)+'. Otherwise '+fmt(SHOP.shipping)+'.' : fmt(SHOP.shipping)+' flat rate across the UK.')+'</span></div>'+
           '<div><strong>Secure payment</strong><span>Card, Apple Pay and Google Pay through Stripe.</span></div>'+
-          '<div><strong>Ready to go</strong><span><a href="#products">See the Slip Lead and order</a></span></div>'+
+          '<div><strong>Ready to go</strong><span><a href="#products">See the full range</a></span></div>'+
         '</div></div>';
     },
 
     products(){
-      return '<section class="block"><div class="wrap"><div class="head"><h1>Products</h1><p>Slip leads for everyday walks, ready to order.</p></div><div class="grid">'+SHOP.products.map(card).join('')+'</div></div></section>';
+      return '<section class="block"><div class="wrap"><div class="head"><h1>Products</h1><p>Handmade kit for you and your dog, ready to order.</p></div><div class="grid">'+SHOP.products.map(card).join('')+'</div></div></section>';
     },
 
     basket(){
